@@ -1,0 +1,6 @@
+task,model,train_accuracy,test_accuracy
+CIFAR-10,NumPy network: 1 x 256 units with SGD,0.447,0.4469
+CIFAR-10,NumPy network: 3 x 512 units with mini-batches and dropout 0.2,0.478,0.4832
+Sports balls,CNN from scratch,0.9874,0.45
+Sports balls,CNN with dropout and L2 and augmentation,0.8289,0.49
+Sports balls,ResNet-18 transfer learning,0.7840,0.76

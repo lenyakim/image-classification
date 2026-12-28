@@ -1,0 +1,9 @@
+numpy
+matplotlib
+seaborn
+scikit-learn
+tensorflow
+torch
+torchvision
+jupyter
+pytest
